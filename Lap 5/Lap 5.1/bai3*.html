@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@100..900&family=Grand+Hotel&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Specially Crafted Tea</title>
+    <style>
+        nav{
+            text-align: center;
+            width: 100%;
+        }
+
+        nav ul li{
+            display: inline-block;
+            padding: 10px;
+            font-size: 13px;
+            transition: 0.4s;
+        }
+
+        nav ul li:hover{
+            font-weight: bold;
+            background: rgb(216, 226, 153);
+        }
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Montserrat", sans-serif;
+        }
+
+        body{
+            position: relative;
+        } 
+
+        /* main header */
+        .main-header{
+            width: 100%;
+            height: 400px;
+            text-align: center;
+            padding-top: 10%;
+            background: linear-gradient(to bottom, rgb(0,0,0,0.6),rgb(0,0,0,0.2)),url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn7ZfQI19LSPZN1SOkKzwAhV-M6p6szoiuWA&s) center/cover;
+        }
+
+        .main-contents{
+            color: white;
+        }
+
+        .main-contents button{
+            width: 90px;
+            height: 25px;
+            background: linear-gradient(to left, rgb(153, 206, 96),rgb(114, 197, 213));
+            color: white;
+            font-weight: bold;
+            border-radius: 90px;
+            border: none;
+            margin: 7px;
+            transition: 0.4s;
+            position: relative;
+            top: 90px;
+        }
+
+        .main-contents button:hover{
+            width: 120px;
+        }
+
+        .main-contents p{
+            font-family: "Grand Hotel", cursive;
+            color: rgb(73, 167, 110);
+            letter-spacing: 3px;
+            word-spacing: 5px;
+            font-size: 25px;
+            position: relative;
+            top: -70px;
+            font-size: 40px;
+        }
+
+        .main-contents h2{
+            font-size: 50px;
+            position: relative;
+            top: -10px;
+        }
+
+        /* menu icon */
+        .menu-icon{
+            background: white;
+            font-size: 25px;
+            position: fixed;
+            border-radius: 7px;
+            top: 20px;
+            left: 20px;
+        } 
+
+        /* menu trái */
+        .left-menu {
+            border: 2px solid rgb(0, 200, 255);
+            position: fixed;
+            top: 0;
+            left: 0;
+            background: white;
+            width: 40%;
+            height: 100vh;
+            display: none;
+            padding: 20px;
+            z-index: 1000;
+            box-shadow: 2px 0 10px rgba(0,0,0,0.15);
+        }
+
+        .left-menu ul{
+            list-style: none;
+        }
+
+        .left-menu i{
+            font-size: 25px;
+            color: rgb(196, 45, 93);
+        }
+
+        .left-menu li{
+            padding: 10px;
+            font-weight: bold;
+            transition: 0.4s;
+        }
+
+        .left-menu li:hover{
+            transform: translateX(20px);
+            color: rgb(111, 183, 78);
+            background: rgb(220, 230, 227);
+        }
+
+        .left-menu a:hover{
+            color: rgb(111, 183, 78);
+            background: rgb(220, 230, 227);
+        }
+
+        .left-menu a{
+            text-decoration: none;
+            color: rgb(112, 226, 226);
+        }
+
+    </style>
+</head>
+<body>
+    <!--Menu icon -->
+    <div class="menu-icon">
+        <i class='bx bx-menu open-menu-icon'></i>
+    </div>
+
+    <div class="left-menu">
+        <i class='bx bx-x disable-menu'></i>
+        <ul>
+            <li><a href="features.html" target="iframe">FEATURES</a></li>
+            <li><a href="about.html" target="iframe">ABOUT</a></li>
+            <li><a href="products.html" target="iframe">PRODUCTS</a></li>
+            <li><a href="services.html" target="iframe">SERVICES</a></li>
+            <li><a href="contacts.html" target="iframe">CONTACTS</a></li>
+        </ul>
+    </div>
+
+    <nav>
+        <ul>
+            <li>FEATURES</li>
+            <li>ABOUT</li>
+            <li>PRODUCTS</li>
+            <li>SERVICES</li>
+            <li>CONTACTS</li>
+        </ul>
+    </nav>
+
+    <div class="left-menu">
+        <i class='bx bx-x disable-menu'></i>
+        <ul>
+            <li>FEATURES</li>
+            <li>ABOUT</li>
+            <li>PRODUCTS</li>
+            <li>SERVICES</li>
+            <li>CONTACTS</li>
+        </ul>
+    </div>
+
+    <div class="main-header">
+        <div class="main-contents">
+            <p>Over hunrred flavors of tea</p>
+            <h2>SPECIALLY CRAFTED TEA</h2>
+            <button>Explore</button>
+        </div>
+    </div> 
+
+    <script>
+         var disableIcon = document.querySelector('.disable-menu');
+        var leftMenu = document.querySelector('.left-menu');
+        var openMenuIcon = document.querySelector(".open-menu-icon")
+
+        disableIcon.addEventListener("click",function(){
+            console.log("ok");
+            leftMenu.style.display = "none";
+        })
+
+        openMenuIcon.addEventListener("click",function(){
+            leftMenu.style.display = "block";
+        })
+    </script>
+</body>
+</html>
